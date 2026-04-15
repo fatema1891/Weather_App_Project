@@ -1,4 +1,4 @@
-package com.example.weatherappproject
+package com.example.weatherappproject.Home
 
 import retrofit2.Call
 import retrofit2.http.GET
